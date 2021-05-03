@@ -85,3 +85,6 @@ Cypher puede ser utilizado para definir índices que agilicen las consultas, exi
 * **Compuesto :** Varias propiedades forman parte del índice.  
 `CREATE INDEX ON :persona(nombre, fecha_nac)`
 
+## Conclusiones
+1. Neo4j es muy interesante ya que esta orientado a los grafos, que en lo personal es algo de lo cual nunca había leído o escuchado. Además, como Cypher está inspirado en SQL, si ya se tiene conocimientos de SQL es muy fácil entender la sintaxis.
+2. Se debería trabajar en mas en las herramientas ETL y de modelado para trabajar de manera más completa con Neo4j.
